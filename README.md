@@ -8,7 +8,7 @@
 
 Building practical software with a focus on clean engineering, useful products and real-world problem solving.
 
-[Portfolio](https://chanul-portfolio-2027.vercel.app/) • [GitHub](https://github.com/DewdisaC)
+[Portfolio](https://chanul-portfolio-2027.vercel.app/) • [GitHub](https://github.com/DewdisaC) • [LinkedIn](https://www.linkedin.com/in/chanul-nakandala-b460b5340/)
 
 </div>
 
@@ -67,6 +67,8 @@ My approach is simple: **turn an idea into a working product, then improve the e
 
 | Project | Engineering Focus | Visibility |
 |---|---|---|
+| **[Tourism Hotel Booking](https://github.com/DewdisaC/tourism-hotel-booking-system)** | Search, stay matching, booking flow, Node API | Public |
+| **[Serendib Stays](https://github.com/DewdisaC/serendib-stays)** | Phone-first hotel search and saved stays | Public |
 | **TaskTracker Mobile** | React Native • Expo • TypeScript • Local persistence • CI | Public |
 | **Employee CRUD** | Java • Jersey • Hibernate • MySQL • REST • Validation | Public |
 | **CA FrontEnd** | Next.js • React • TypeScript • SCSS • Client delivery | Private |
