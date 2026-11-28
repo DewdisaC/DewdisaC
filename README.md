@@ -69,6 +69,7 @@ My approach is simple: **turn an idea into a working product, then improve the e
 |---|---|---|
 | **[Tourism Hotel Booking](https://github.com/DewdisaC/tourism-hotel-booking-system)** | Search, stay matching, booking flow, Node API | Public |
 | **[LaneLedger](https://github.com/DewdisaC/laneledger)** | Student expenses in LKR, category totals, Node API | Public |
+| **[ModelMeter](https://github.com/DewdisaC/modelmeter)** | AI spend, waste score, smaller-model saving, Node API | Public |
 | **[Serendib Stays](https://github.com/DewdisaC/serendib-stays)** | Phone-first hotel search and saved stays | Public |
 | **TaskTracker Mobile** | React Native • Expo • TypeScript • Local persistence • CI | Public |
 | **Employee CRUD** | Java • Jersey • Hibernate • MySQL • REST • Validation | Public |
